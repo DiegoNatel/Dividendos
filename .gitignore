@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+dados/cache/
+.ipynb_checkpoints/
+
+# saidas geradas
+saida/
+saida_demo/
+dados/*.csv
+dados/exemplo_sintetico/
